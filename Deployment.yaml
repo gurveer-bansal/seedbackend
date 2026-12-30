@@ -15,7 +15,7 @@ spec:
         app: backend
     spec:
       containers:
-      - name: seedlyBackend
+      - name: seedlybackend
         image: bansalsaab/seedbackend:latest 
         ports:
         - containerPort: 5001
